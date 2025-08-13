@@ -1,0 +1,15 @@
+{
+    "name": "Neon Token Coins",
+    "symbol": "NTC",
+    "type": "ERC20",
+    "decimals": 6,
+    "description": "A stablecoin with built-in expiration for safer transactions.",
+    "website": "https://neontokencoins.com",  
+    "explorer": "https://etherscan.io/token/0x9f17e643b73087de552a75a1278238a6165ee092",
+    "status": "active",
+    "id": "0x9f17e643b73087de552a75a1278238a6165ee092",
+    "links": {
+        "twitter": "https://x.com/CoinsNeon11805",     
+        "website": "https://neontokencoins.com"         
+    }
+}
